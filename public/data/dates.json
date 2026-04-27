@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "name": "Ajwa",
+    "image": "https://nazijdates.com/wp-content/uploads/2025/03/Ajwa.webp",
+    "origin": "Madinah, Saudi Arabia",
+    "mainGrowingRegions": ["Madinah"],
+    "averagePriceSAR": "80–150 SAR/kg",
+    "shortDescription": "Premium soft, dark dates from Madinah.",
+    "nutritionHighlights": ["Fiber", "Potassium", "Antioxidants"],
+    "healthBenefits": "Ajwa dates are rich in antioxidants which may help reduce oxidative stress. They contain fiber that supports digestion and may help regulate blood sugar when eaten in moderation. Traditionally valued for heart health support due to potassium content."
+  },
+  {
+    "id": 2,
+    "name": "Medjool",
+    "image": "https://www.nutsupply.com/cdn/shop/files/Dates_medjool_3.jpg?v=1775074384",
+    "origin": "Morocco",
+    "mainGrowingRegions": ["Saudi Arabia", "Jordan", "USA", "Morocco"],
+    "averagePriceSAR": "50–90 SAR/kg",
+    "shortDescription": "Large, soft, caramel-like dates.",
+    "nutritionHighlights": ["Natural sugars", "Magnesium", "Fiber"],
+    "healthBenefits": "Medjool dates are high in natural sugars for quick energy. They contain fiber that aids digestion and magnesium which supports muscle and nerve function."
+  },
+  {
+    "id": 3,
+    "name": "Sukkari",
+    "image": "https://nazijdates.com/wp-content/uploads/2026/01/Sukkari-Dates-Benefits-Nutrition-and-Health-1200x675.webp",
+    "origin": "Al Qassim, Saudi Arabia",
+    "mainGrowingRegions": ["Qassim"],
+    "averagePriceSAR": "40–80 SAR/kg",
+    "shortDescription": "Very sweet, golden soft dates.",
+    "nutritionHighlights": ["Iron", "Potassium", "Energy"],
+    "healthBenefits": "Sukkari dates are rich in natural sugars and minerals like potassium. They provide quick energy and may help support digestive health."
+  },
+  {
+    "id": 4,
+    "name": "Safawi",
+    "image": "https://www.saudiarabiadates.com/wp-content/uploads/2026/02/Safawi-Loose-Dates.jpg.webp",
+    "origin": "Madinah, Saudi Arabia",
+    "mainGrowingRegions": ["Madinah"],
+    "averagePriceSAR": "40–70 SAR/kg",
+    "shortDescription": "Dark, chewy dates with mild sweetness.",
+    "nutritionHighlights": ["Fiber", "Iron"],
+    "healthBenefits": "Safawi dates contain fiber that supports digestion and iron that contributes to normal blood function."
+  },
+  {
+    "id": 5,
+    "name": "Khalas",
+    "image": "https://mangoes.ae/cdn/shop/files/Khalas-Dates-Dubai-UAE.jpg?v=1772666621",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Al-Ahsa", "Qassim"],
+    "averagePriceSAR": "30–60 SAR/kg",
+    "shortDescription": "Balanced sweetness, soft texture.",
+    "nutritionHighlights": ["Potassium", "Fiber"],
+    "healthBenefits": "Khalas dates are known for balanced nutrition and may help maintain energy levels and support digestive health."
+  },
+  {
+    "id": 6,
+    "name": "Khudri",
+    "image": "https://mangoes.ae/cdn/shop/files/Khudri-Dry-Dates-Dubai-UAE.jpg?v=1772666610",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Najd", "Qassim"],
+    "averagePriceSAR": "20–40 SAR/kg",
+    "shortDescription": "Wrinkled, medium sweet dates.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Khudri dates provide dietary fiber that promotes gut health and helps maintain digestion."
+  },
+  {
+    "id": 7,
+    "name": "Segai",
+    "image": "https://prod-bateel.gumlet.io/media/catalog/product/cache/3a25101347ce2705a9f358be91b6378b/0/1/01_sgai_orange_lf_1.jpg",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Riyadh"],
+    "averagePriceSAR": "35–70 SAR/kg",
+    "shortDescription": "Two-tone dates, firm outside soft inside.",
+    "nutritionHighlights": ["Minerals", "Fiber"],
+    "healthBenefits": "Segai dates offer a mix of nutrients that may support energy production and digestion."
+  },
+  {
+    "id": 8,
+    "name": "Mabroom",
+    "image": "https://www.themaralalia.com/cdn/shop/files/IMG_20240101_190837.png?v=1733051598",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Madinah"],
+    "averagePriceSAR": "60–100 SAR/kg",
+    "shortDescription": "Long, firm, less sweet dates.",
+    "nutritionHighlights": ["Protein traces", "Fiber"],
+    "healthBenefits": "Mabroom dates are less sweet and may be suitable for controlled sugar intake while still providing fiber."
+  },
+  {
+    "id": 9,
+    "name": "Barhi",
+    "image": "https://cdn.mafrservices.com/sys-master-root/h33/hff/49997902282782/392535_main.jpg",
+    "origin": "Iraq",
+    "mainGrowingRegions": ["Saudi Arabia", "Iraq"],
+    "averagePriceSAR": "25–50 SAR/kg",
+    "shortDescription": "Round, often eaten fresh (yellow stage).",
+    "nutritionHighlights": ["Vitamin C", "Fiber"],
+    "healthBenefits": "Barhi dates in fresh stage contain vitamins and antioxidants that support immune health."
+  },
+  {
+    "id": 10,
+    "name": "Deglet Noor",
+    "image": "https://specialtyproduce.com/sppics/11768.png",
+    "origin": "Algeria",
+    "mainGrowingRegions": ["Tunisia", "Algeria"],
+    "averagePriceSAR": "25–45 SAR/kg",
+    "shortDescription": "Semi-dry, firm dates.",
+    "nutritionHighlights": ["Fiber", "Potassium"],
+    "healthBenefits": "Deglet Noor dates support digestion and provide sustained energy."
+  },
+
+  {
+    "id": 11,
+    "name": "Zahidi",
+    "image": "https://insafdryfruits.com/cdn/shop/files/KajoorZahidi.jpg?v=1733688188",
+    "origin": "Iraq",
+    "mainGrowingRegions": ["Middle East"],
+    "averagePriceSAR": "20–35 SAR/kg",
+    "shortDescription": "Dry, nutty flavor.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Zahidi dates are lower in moisture and help support digestive health."
+  },
+  {
+    "id": 12,
+    "name": "Halawi",
+    "image": "https://specialtyproduce.com/sppics/132534.png",
+    "origin": "Iraq",
+    "mainGrowingRegions": ["Middle East"],
+    "averagePriceSAR": "30–55 SAR/kg",
+    "shortDescription": "Soft and honey-like.",
+    "nutritionHighlights": ["Natural sugars"],
+    "healthBenefits": "Halawi dates provide quick energy and mild digestive support."
+  },
+  {
+    "id": 13,
+    "name": "Thoory",
+    "image": "https://cdn.tasteatlas.com/images/ingredients/9b0f624995164b3fae947379ce455c67.jpg?w=600",
+    "origin": "Algeria",
+    "mainGrowingRegions": ["North Africa"],
+    "averagePriceSAR": "20–40 SAR/kg",
+    "shortDescription": "Dry baking dates.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Thoory dates are useful for cooking and support digestive function."
+  },
+  {
+    "id": 14,
+    "name": "Rabbi",
+    "image": "https://5.imimg.com/data5/ANDROID/Default/2021/2/BW/OL/UA/55177255/img-20210126-wa0015-jpg.jpg",
+    "origin": "Iran",
+    "mainGrowingRegions": ["Iran"],
+    "averagePriceSAR": "20–35 SAR/kg",
+    "shortDescription": "Dark, semi-dry dates.",
+    "nutritionHighlights": ["Iron"],
+    "healthBenefits": "Rabbi dates may help support iron intake and energy levels."
+  },
+  {
+    "id": 15,
+    "name": "Mazafati",
+    "image": "https://safadryfruitsandspices.com/wp-content/uploads/2025/03/mazafati-bulk.jpg",
+    "origin": "Iran",
+    "mainGrowingRegions": ["Iran"],
+    "averagePriceSAR": "30–60 SAR/kg",
+    "shortDescription": "Soft, juicy black dates.",
+    "nutritionHighlights": ["Moisture-rich", "Potassium"],
+    "healthBenefits": "Mazafati dates are hydrating and support electrolyte balance."
+  },
+
+  {
+    "id": 16,
+    "name": "Piarom",
+    "image": "https://tokba.com/wp-content/uploads/2021/08/Piarom-Dates.jpg",
+    "origin": "Iran",
+    "mainGrowingRegions": ["Iran"],
+    "averagePriceSAR": "60–120 SAR/kg",
+    "shortDescription": "Premium semi-dry dates.",
+    "nutritionHighlights": ["Low sugar perception"],
+    "healthBenefits": "Piarom dates have lower perceived sweetness and provide steady energy."
+  },
+  {
+    "id": 17,
+    "name": "Dayri",
+    "image": "https://specialtyproduce.com/sppics/11340.png",
+    "origin": "Iraq",
+    "mainGrowingRegions": ["Iraq"],
+    "averagePriceSAR": "25–50 SAR/kg",
+    "shortDescription": "Long, dark, chewy dates.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Dayri dates aid digestion and provide sustained energy."
+  },
+  {
+    "id": 18,
+    "name": "Amber",
+    "image": "https://tamooriya.com/cdn/shop/files/IMG_1418.jpg?v=1770971128&width=1946",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Madinah"],
+    "averagePriceSAR": "100–180 SAR/kg",
+    "shortDescription": "Large, premium Madinah dates.",
+    "nutritionHighlights": ["Protein traces", "Fiber"],
+    "healthBenefits": "Amber dates are nutrient-dense and support overall energy levels."
+  },
+  {
+    "id": 19,
+    "name": "Saggae",
+    "image": "https://www.themaralalia.com/cdn/shop/files/IMG_20240101_191739.png?v=1733051245",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Qassim"],
+    "averagePriceSAR": "40–80 SAR/kg",
+    "shortDescription": "Distinct layered texture.",
+    "nutritionHighlights": ["Minerals"],
+    "healthBenefits": "Saggae dates provide minerals that support metabolism."
+  },
+  {
+    "id": 20,
+    "name": "Ajwa Al Aliya",
+    "image": "https://cdn.salla.sa/DKpGy/9d2ca1ed-2bd2-4954-b80f-2b1aef0b6fba-1000x1000-JkDiGU0nsMQ6xMw1shdwoW8kLKTIB2s97KfTw7ly.jpg",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Madinah"],
+    "averagePriceSAR": "120–200 SAR/kg",
+    "shortDescription": "High-grade Ajwa variety.",
+    "nutritionHighlights": ["Antioxidants"],
+    "healthBenefits": "Contains antioxidants that may support cellular health."
+  },
+
+  {
+    "id": 21,
+    "name": "Lulu",
+    "image": "https://i0.wp.com/saharidates.com/wp-content/uploads/2020/02/10-Web-2.png?fit=1040%2C720&ssl=1",
+    "origin": "UAE",
+    "mainGrowingRegions": ["Gulf region"],
+    "averagePriceSAR": "25–45 SAR/kg",
+    "shortDescription": "Small, dark, sweet dates.",
+    "nutritionHighlights": ["Energy"],
+    "healthBenefits": "Lulu dates provide quick energy and support daily nutrition."
+  },
+  {
+    "id": 22,
+    "name": "Fard",
+    "image": "https://farmaishdryfruits.com/wp-content/uploads/2024/02/Fard4.webp",
+    "origin": "Oman",
+    "mainGrowingRegions": ["Oman"],
+    "averagePriceSAR": "20–35 SAR/kg",
+    "shortDescription": "Firm, less sweet dates.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Fard dates support digestion and are less sugary."
+  },
+  {
+    "id": 23,
+    "name": "Khadrawy",
+    "image": "https://goldendatesfarm.com/cdn/shop/files/unnamed_57.jpg?v=1768791238&width=2048",
+    "origin": "Iraq",
+    "mainGrowingRegions": ["Middle East"],
+    "averagePriceSAR": "30–50 SAR/kg",
+    "shortDescription": "Soft and moist.",
+    "nutritionHighlights": ["Moisture-rich"],
+    "healthBenefits": "Khadrawy dates help maintain hydration and digestion."
+  },
+  {
+    "id": 24,
+    "name": "Sayer",
+    "image": "https://tokba.com/wp-content/uploads/2021/08/Sayer-Dates.jpg",
+    "origin": "Iran",
+    "mainGrowingRegions": ["Iran"],
+    "averagePriceSAR": "15–30 SAR/kg",
+    "shortDescription": "Economical, sweet dates.",
+    "nutritionHighlights": ["Energy"],
+    "healthBenefits": "Sayer dates provide affordable energy and basic nutrients."
+  },
+  {
+    "id": 25,
+    "name": "Zahedi Gold",
+    "image": "https://tokba.com/wp-content/uploads/2021/08/Zahedi-Dates.jpg",
+    "origin": "Iran",
+    "mainGrowingRegions": ["Iran"],
+    "averagePriceSAR": "20–35 SAR/kg",
+    "shortDescription": "Golden dry dates.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Supports digestion and gut health."
+  },
+
+  {
+    "id": 26,
+    "name": "Khenaizi",
+    "image": "https://markstor.com/wp-content/uploads/2019/12/916QE3V5kxL._SL1500_.jpg",
+    "origin": "UAE",
+    "mainGrowingRegions": ["UAE"],
+    "averagePriceSAR": "25–50 SAR/kg",
+    "shortDescription": "Dark red, sweet dates.",
+    "nutritionHighlights": ["Iron"],
+    "healthBenefits": "Khenaizi dates may support blood health due to iron."
+  },
+  {
+    "id": 27,
+    "name": "Shishi",
+    "image": "https://alwathbadates.ae/wp-content/uploads/2023/01/shishi_dates-450x450.png",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Qassim"],
+    "averagePriceSAR": "20–40 SAR/kg",
+    "shortDescription": "Semi-dry with balanced sweetness.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Helps support digestion and energy."
+  },
+  {
+    "id": 28,
+    "name": "Anbara",
+    "image": "https://portalcdn.spa.gov.sa/backend/original/202409/XVGBdlHPRo883FcuLvcMOXfV2r7OU75on9kfY6EC.jpg",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Madinah"],
+    "averagePriceSAR": "120–200 SAR/kg",
+    "shortDescription": "Large and rare premium dates.",
+    "nutritionHighlights": ["Protein traces"],
+    "healthBenefits": "Nutrient-dense and high in fiber."
+  },
+  {
+    "id": 29,
+    "name": "Wanan",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMaKO_CI5hk6gVxKeih4cJ0AM2stKQLykDbA&s",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Qassim"],
+    "averagePriceSAR": "30–60 SAR/kg",
+    "shortDescription": "Soft, sweet dates.",
+    "nutritionHighlights": ["Energy"],
+    "healthBenefits": "Provides quick energy and nutrients."
+  },
+  {
+    "id": 30,
+    "name": "Rutab",
+    "image": "https://5.imimg.com/data5/ANDROID/Default/2023/4/298756254/EY/XR/LY/117399287/product-jpeg.jpg",
+    "origin": "Middle East",
+    "mainGrowingRegions": ["Saudi Arabia"],
+    "averagePriceSAR": "20–40 SAR/kg",
+    "shortDescription": "Fresh, moist stage dates.",
+    "nutritionHighlights": ["Hydration", "Vitamins"],
+    "healthBenefits": "Rutab dates are hydrating and easier to digest."
+  },
+
+  {
+    "id": 31,
+    "name": "Maktoom",
+    "image": "https://aradbranding-en-uploads.fsn1.your-objectstorage.com/topics/96eb7b5c76efcdf39b39421fd428d71eabd7f727.webp",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Qassim"],
+    "averagePriceSAR": "30–55 SAR/kg",
+    "shortDescription": "Medium soft, balanced taste.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Supports digestion and daily energy needs."
+  },
+  {
+    "id": 32,
+    "name": "Nabtat Ali",
+    "image": "https://cdn.salla.sa/YeGmO/yTpvzwx8uZSWloO6xYjs9W7ya9qE4eeyJ7fNoCLH.jpg",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Riyadh"],
+    "averagePriceSAR": "50–90 SAR/kg",
+    "shortDescription": "Soft and slightly chewy.",
+    "nutritionHighlights": ["Minerals"],
+    "healthBenefits": "Helps maintain electrolyte balance."
+  },
+  {
+    "id": 33,
+    "name": "Sagai Premium",
+    "image": "https://www.worldofdates.com/cdn/shop/products/sagai-819138.jpg?v=1667933985",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Qassim"],
+    "averagePriceSAR": "60–110 SAR/kg",
+    "shortDescription": "High-grade Sagai dates.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Supports gut health and digestion."
+  },
+  {
+    "id": 34,
+    "name": "Kholas Al Kharj",
+    "image": "https://f.nooncdn.com/p/pzsku/Z689E19BB73F58DDE884CZ/45/1745587563/8ca44aee-c1da-4158-a953-1c1113ad84d3.jpg?width=480",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Al Kharj"],
+    "averagePriceSAR": "40–75 SAR/kg",
+    "shortDescription": "Regional Khalas variety.",
+    "nutritionHighlights": ["Potassium"],
+    "healthBenefits": "Supports heart and muscle function."
+  },
+  {
+    "id": 35,
+    "name": "Rashoodia",
+    "image": "https://saudipedia.com/var/site/storage/images/9/0/1/8/2598109-1-eng-GB/b90f83db461a-177058.jpg",
+    "origin": "Saudi Arabia",
+    "mainGrowingRegions": ["Najd"],
+    "averagePriceSAR": "30–60 SAR/kg",
+    "shortDescription": "Traditional Najdi dates.",
+    "nutritionHighlights": ["Fiber"],
+    "healthBenefits": "Promotes digestive health and energy."
+  }
+]
